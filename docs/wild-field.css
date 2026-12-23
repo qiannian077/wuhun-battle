@@ -1,0 +1,21 @@
+/* Shared dimensions align the original artwork and the environmental overlays at every aspect ratio. */
+.wild-field{opacity:1!important;overflow:hidden;background:#1e323f}
+.wild-field[data-wild=ridge]{background:#41585d}
+.wild-field[data-wild=kiln]{background:#453b48}
+.wild-field img,.wild-field-fx{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.wild-field::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#090e2561,transparent 24%,transparent 73%,#08162275);pointer-events:none}
+.duel-stage:has(.wild-field) .stage-top span{background:#0a1725dc;border-color:#f1e6c24d}
+.duel-stage:has(.wild-field) .actor .stand{border-color:color-mix(in srgb,var(--a),transparent 83%);background:radial-gradient(ellipse,#04121e82,transparent 70%);box-shadow:none}
+.duel-stage:has(.wild-field) .axial{opacity:.56}
+.wf-flow{opacity:.42;animation:wf-flow 8s linear infinite}
+.wf-breeze{animation:wf-breeze 8.5s ease-in-out infinite;opacity:.38}
+.wf-embers{animation:wf-embers 9s ease-in-out infinite;opacity:.74}
+@keyframes wf-flow{to{stroke-dashoffset:-78}}
+@keyframes wf-breeze{0%,100%{transform:translate(-12px,2px);opacity:.13}54%{transform:translate(10px,-3px);opacity:.45}}
+@keyframes wf-embers{0%,100%{transform:translate(0,2px);opacity:.42}54%{transform:translate(5px,-6px);opacity:.78}}
+.arena-quiet .wild-field-fx *{animation:none!important}
+@media(prefers-reduced-motion:reduce){.wild-field-fx *{animation:none}}
+.wild-notes{margin:7px 0 13px;padding:8px 10px;border-left:2px solid #81876d;background:#e7e5d8;color:#3c4c45}
+.wild-notes small{display:block;color:#4e6151;font-size:10px;letter-spacing:.08em;margin:0 0 3px;font-weight:750}
+.wild-notes p{margin:0;font-size:12px;line-height:1.55}
+.wild-notes.wild-notes--after{margin:9px 0 7px}

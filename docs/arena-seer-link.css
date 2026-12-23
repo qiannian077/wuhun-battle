@@ -1,0 +1,4 @@
+/* Separate reversible entry; legacy gameplay and saves are untouched. */
+.classic-entry{max-width:64rem;box-sizing:border-box;margin:.85rem auto .1rem;width:calc(100% - 2rem);display:flex;align-items:center;justify-content:space-between;gap:.8rem;padding:.7rem .8rem;background:#244650;border:1px solid #507078;color:#f1f3e9;border-radius:.7rem;line-height:1.45}
+.classic-entry>div{display:grid;gap:.12rem}.classic-entry span{font-size:.86rem;color:#c6dde0}.classic-entry a{font-weight:700;padding:.55rem .7rem;background:#c5ead8;color:#142f39;border-radius:.4rem;text-decoration:none;white-space:nowrap;align-self:center}.classic-entry a:focus-visible{outline:3px solid #ffdd9a;outline-offset:3px}
+@media(max-width:420px){.classic-entry{align-items:center}.classic-entry a{font-size:.84rem}.classic-entry span{font-size:.78rem}}
